@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certificado de Conclusão</title>
+<style>
+:root{--aqua:#2FAF9B;--white:#FFFFFF;--ink:#202626;--muted:#596563;--line:#d8e4e2;--soft:#eef8f6}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#e8eeed;color:var(--ink);font-family:"Trebuchet MS",Verdana,sans-serif}
+@page{size:A4 landscape;margin:0}
+.page{position:relative;width:297mm;height:210mm;margin:12px auto;padding:13mm;background:var(--white);display:grid;place-items:center;overflow:hidden;page-break-after:always;break-after:page;box-shadow:0 16px 40px rgba(20,30,30,.16)}
+.certificate-landscape{position:relative;width:260mm;height:184mm;padding:10mm 14mm;background:var(--white);border:2.4mm solid var(--aqua);border-radius:8mm;box-shadow:inset 0 0 0 1.2mm var(--white),inset 0 0 0 1.8mm var(--aqua);overflow:hidden;text-align:center}
+.certificate-landscape:before{content:"";position:absolute;inset:7mm;border:1px solid rgba(47,175,155,.22);border-radius:5mm}
+.cert-bg-dot{position:absolute;width:2.2mm;height:2.2mm;border-radius:50%;background:rgba(47,175,155,.18)}
+.cert-curve{position:absolute;border:1mm solid rgba(47,175,155,.12);border-color:rgba(47,175,155,.12) transparent transparent transparent;border-radius:50%;width:52mm;height:24mm}
+.cert-curve.left{left:12mm;top:20mm}
+.cert-curve.right{right:12mm;bottom:20mm;transform:rotate(180deg)}
+.cert-top-small{position:relative;color:var(--aqua);font-weight:900;font-size:11pt;letter-spacing:.12em}
+.cert-main-title{position:relative;margin-top:2mm;font-family:Georgia,"Times New Roman",serif;font-size:38pt;line-height:1;color:var(--ink)}
+.cert-conclusion-band{position:relative;display:inline-block;margin-top:3mm;padding:2.5mm 17mm;background:var(--aqua);color:var(--white);font-size:12pt;font-weight:900;letter-spacing:.12em}
+.cert-body{position:relative;margin:8mm auto 0;max-width:150mm;font-size:12.3pt}
+.cert-body p{margin:0 0 2.4mm}
+.cert-name{height:13mm;margin:1mm auto 3mm;width:132mm;border-bottom:1.1mm solid var(--ink)}
+.cert-highlight{margin:2mm auto 3mm;max-width:154mm;color:var(--aqua);font-size:13.3pt;font-weight:900}
+.cert-side-img{position:absolute;top:68mm;width:43mm;height:31mm;object-fit:contain;background:var(--soft);border:1px solid var(--line)}
+.cert-side-left{left:15mm}
+.cert-side-right{right:15mm}
+.cert-premium-seal{position:absolute;left:50%;bottom:19mm;width:30mm;height:30mm;transform:translateX(-50%);object-fit:contain}
+.cert-footer{position:absolute;left:18mm;right:18mm;bottom:7mm;display:grid;grid-template-columns:1fr 44mm 1fr;gap:12mm;align-items:end;font-size:10.3pt}
+.cert-sign-line{border-top:1px solid var(--ink);padding-top:2mm}
+.cert-footer-center{color:var(--aqua);font-weight:900;line-height:1.25}
+@media(max-width:980px){.page{width:100vw;height:70.7vw;max-height:100vh;margin:0;padding:3vw;box-shadow:none}.certificate-landscape{width:100%;height:100%;padding:3.4vw 4.8vw;border-width:.8vw;border-radius:2.6vw;box-shadow:inset 0 0 0 .4vw var(--white),inset 0 0 0 .62vw var(--aqua)}}
+@media print{html,body{background:var(--white)}.page{margin:0;box-shadow:none}}
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="certificate-landscape" aria-label="Certificado de Conclusão">
+    <span class="cert-bg-dot" style="left:26mm;top:34mm"></span>
+    <span class="cert-bg-dot" style="right:30mm;top:42mm"></span>
+    <span class="cert-bg-dot" style="left:50mm;bottom:32mm"></span>
+    <span class="cert-curve left"></span>
+    <span class="cert-curve right"></span>
+    <img class="cert-side-img cert-side-left" src="assets/cert-hand.png" alt="">
+    <img class="cert-side-img cert-side-right" src="assets/cert-check.png" alt="">
+    <div class="cert-top-small">+250 ATIVIDADES</div>
+    <div class="cert-main-title">CERTIFICADO</div>
+    <div class="cert-conclusion-band">DE CONCLUSÃO</div>
+    <div class="cert-body">
+      <p>Certificamos que</p>
+      <div class="cert-name"></div>
+      <p>concluiu as atividades de coordenação, escrita e exercícios físicos simples do material</p>
+      <div class="cert-highlight">+250 atividades de coordenação e escrita para adultos e idosos em reabilitação pós-AVC</div>
+      <p>Material de apoio visual e prático para treino de coordenação, atenção, escrita e atividades funcionais simples.</p>
+    </div>
+    <img class="cert-premium-seal" src="assets/cert-seal-premium.png" alt="">
+    <div class="cert-footer">
+      <div class="cert-sign-line">____ / ____ / ______<br>Data</div>
+      <div class="cert-footer-center">Concluído com dedicação e cuidado</div>
+      <div class="cert-sign-line">________________________________<br>Assinatura</div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
